@@ -1,0 +1,504 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: blanchedalmond;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background: green;
+    align-items: center;
+    padding: 20px;
+
+}
+
+.logo {
+    width: 200px;
+}
+
+.logo img {
+    width: 90px;
+    height: 80px;
+}
+
+nav {
+    flex: 1;
+    text-align: right;
+
+}
+
+nav a {
+    color: goldenrod;
+    padding-right: 10px;
+    text-decoration: none;
+    font-size: 20px;
+    justify-content: space-between;
+    margin-left: 50px;
+}
+
+/* after the header*/
+/*main page*/
+.hero-section {
+    text-align: center;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    background-color: blanchedalmond;
+}
+
+.main-title {
+    margin-top: 40px;
+    margin-right: 15%;
+    margin-left: 15%;
+    color: green;
+    font-size: 50px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 30px;
+    width: 50%;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 20px;
+}
+
+#video {
+    width: 100%;
+    height: 40%;
+    padding: 20px;
+}
+
+.main-para {
+    font-size: 50px;
+    text-align: center;
+    text-decoration: solid;
+    text-shadow: 2cm;
+}
+
+.head {
+    background-color: blanchedalmond;
+    margin-top: 0px;
+}
+
+.row {
+    background-color: blanchedalmond;
+    margin-top: 10px;
+    color: green;
+}
+
+.resources {
+    color: green;
+}
+/* services*/
+.mental-sec {
+    display: flex;
+    justify-content: space-between;
+    background-color: green;
+}
+
+.mental-img img {
+    width: 700px;
+    height: 500px;
+    padding: 10px;
+}
+
+.mental-sec .mental {
+    width: 50%;
+    justify-content: center;
+}
+
+.mental button {
+    height: 8vh;
+    width: auto;
+    border-radius: 50px;
+    margin-top: 30px;
+    margin-left: 25%;
+    margin-right: 25%;
+
+
+}
+
+.mental h2 {
+    font-size: 30px;
+
+    margin-top: 25%;
+    color: gold;
+}
+
+.sub-h2 {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 10px;
+}
+
+.physical {
+    display: flex;
+    justify-content: space-between;
+    background-color: blanchedalmond;
+}
+
+.physical .phy-txt {
+    width: 50%;
+    justify-content: center;
+}
+
+.phy-img img {
+    width: 700px;
+    height: 500px;
+    padding: 10px;
+}
+
+.phy-h3 {
+    font-size: 30px;
+    margin-left: 40px;
+    margin-top: 25%;
+    color: green;
+}
+
+.sub-phy {
+    font-size: 20px;
+    margin-left: 5px;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+.nutrution {
+    display: flex;
+    justify-content: space-between;
+    background-color: green;
+}
+
+.nut-img img {
+    width: 700px;
+    height: 500px;
+    padding: 10px;
+}
+
+.nut-sub {
+    font-size: 20px;
+    margin-left: 5px;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+.nut-h4 {
+    font-size: 60px;
+    margin-top: 25%;
+    color: gold;
+}
+
+.button-3 {
+    height: 8vh;
+    width: auto;
+    border-radius: 50px;
+    margin-top: 30px;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+.mis-sec {
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 20px;
+    color: green;
+}
+
+.vis-sec {
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+    color: green;
+}
+
+.val-sec {
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+    color: green;
+}
+
+.res-head img {
+    width: 100%;
+    height: 100%;
+}
+
+.card {
+    margin-top: 10px;
+}
+
+.mission {
+    display: flex;
+}
+
+.footer {
+    background-color: green;
+}
+
+.cont-sec {
+    padding: 20px;
+    background-color: blanchedalmond;
+
+}
+
+.cont-img img {
+    width: 100%;
+    height: 50%;
+    margin-top: 10px;
+   
+
+}
+
+.form {
+    flex-wrap: wrap;
+}
+
+.form-st {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.form-st {
+    font-weight: bold;
+    padding: 8px;
+}
+
+.form-st form input {
+    width: 100%;
+    margin-top: 10px;
+    padding: 20px;
+
+}
+
+.button-end {
+    width: auto;
+    border-radius: 80px;
+    margin-top: 30px;
+    font-weight: bold;
+    height: 8vh;
+
+}
+
+.h1-cont {
+    font-size: 40px;
+    text-align: center;
+    color: green;
+    margin-top: 10px;
+}
+
+.para-end {
+    font-size: 20px;
+    text-align: center;
+}
+
+.bottom a {
+    color: goldenrod;
+    text-decoration: none;
+    font-size: 25px;
+    justify-content: space-between;
+    margin-right: 100px;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .main-title {
+        font-size: 1.5rem;
+    }
+    
+    .main-para h1 {
+        font-size: 1.4rem;
+    }
+    
+    .fs-4 {
+        font-size: 1rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo img {
+       width: 90px;
+       height: 50px;
+       margin-left: 50px;
+    }
+    
+    .main-title {
+        font-size: 1.3rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .main-para h1 {
+        font-size: 1.2rem;
+    }
+    nav a{
+        font-size: 14px;
+            padding: 0;
+        margin: 0;
+    }
+
+nav {
+    display: flex;
+    gap: 9px;   
+}
+
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mental-sec,
+    .physical,
+    .nutrution {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .physical {
+        flex-direction: column-reverse;
+    }
+    
+    .mental-img img,
+    .phy-img img,
+    .nut-img img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    nav {
+        order: 2;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .logo {
+        order: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .mental-sec,
+    .physical,
+    .nutrution {
+        padding: 1.5rem 1rem;
+    }
+    
+    .h2 h2 {
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    
+    .phy-h3 h3 {
+        text-align: center;
+        font-size: 1.4rem;
+    }
+    
+    .nut-h4 h4 {
+        font-size: 1.3rem;
+    }
+    
+    .sub-h2 p,
+    .sub-phy p,
+    .nut-sub p {
+        font-size: 1rem;
+    }
+    .main-title{
+        text-align: center;
+        font-size: large;
+    }
+}
+/* Responsive design contact page */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+    
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .cont-sec {
+        padding: 1rem;
+    }
+    
+    .form {
+        padding: 1.5rem;
+    }
+    
+    .h1-cont h2 {
+        font-size: 1.5rem;
+    }
+    
+    footer {
+        padding: 1.5rem 1rem;
+    }
+    
+    footer a {
+        display: block;
+        margin: 0.5rem 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 0.5rem;
+    }
+    
+    .logo img {
+        max-height: 50px;
+    }
+    
+    nav {
+        gap: 0.75rem;
+    }
+    
+    nav a {
+        font-size: 0.9rem;
+    }
+    
+    .cont-sec {
+        padding: 0.5rem;
+    }
+    .cont-img{
+        max-width: 100%;
+        height: auto;
+    }
+    .form {
+        padding: 1rem;
+    }
+    
+    .form-st input {
+        padding: 0.6rem;
+        font-size: 0.9rem;
+    }
+    
+    .button-end .btn {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}
